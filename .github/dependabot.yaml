@@ -7,6 +7,10 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    groups:
+      aws-sdk:
+        patterns:
+          - "github.com/aws/*"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
