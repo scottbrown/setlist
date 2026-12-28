@@ -9,8 +9,8 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/organizations v1.66.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2
 	github.com/aws/aws-sdk-go-v2/service/ssoadmin v1.56.0
-	github.com/go-ini/ini v1.67.0
 	github.com/spf13/cobra v1.10.2
+	gopkg.in/ini.v1 v1.67.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
