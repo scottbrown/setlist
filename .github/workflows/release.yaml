@@ -28,7 +28,7 @@ jobs:
           version: v1
           args: mod -licenses -json -output bom.json
       - name: Create Release
-        uses: softprops/action-gh-release@v3.1.0
+        uses: softprops/action-gh-release@v3.1.1
         with:
           files: |
             bom.json
